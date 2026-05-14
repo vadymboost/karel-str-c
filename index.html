@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karel Strýc – Montáže kuchyní a nábytku</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══ NAVBAR ══ -->
+<nav id="navbar">
+  <div class="nav-brand">
+    <div class="nav-logo">
+      <!--
+      ╔══════════════════════════════════════════════════╗
+      ║  LOGO V NAVIGACI                                 ║
+      ║  Nahraďte SVG níže za <img> tag s vaším logem:  ║
+      ║  <img src="logo.png" alt="Karel Strýc logo"     ║
+      ║       style="width:38px;height:38px;             ║
+      ║              object-fit:contain;" />             ║
+      ╚══════════════════════════════════════════════════╝
+      -->
+      <img src="Potisk_na_tricko_Montaze_Stryc.webp" alt="Karel Strýc logo" style="width:256px;height:256px;object-fit:contain;"/>  
+    </div>
+    <div>
+      <div class="nav-brand-name">Karel <span>Strýc</span></div>
+    </div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#o-nas" onclick="showMain()">O nás</a></li>
+    <li><a href="#sluzby" onclick="showMain()">Služby</a></li>
+    <li><a href="#prace" onclick="showMain()">Práce</a></li>
+    <li><a href="#kontakt" onclick="showMain()">Kontakt</a></li>
+  </ul>
+</nav>
+
+<!-- ══ HLAVNÍ OBSAH ══ -->
+<div id="main-site">
+
+  <!-- HERO -->
+  <section id="uvod">
+    <div class="hero-grain"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Zlínský kraj &amp; okolí</p>
+      <h1 class="hero-title">Karel Strýc<br/><em>Montáže kuchyní</em></h1>
+      <p class="hero-sub">Profesionální montáž kuchyní, nábytku a dveří na míru. Váš prostor, vaše představa – moje řemeslo.</p>
+      <a href="#o-nas" class="hero-cta">Zjistit více</a>
+    </div>
+    <div class="hero-scroll">
+      <svg viewBox="0 0 24 24" stroke-width="1.8"><polyline points="6 9 12 15 18 9"/></svg>
+      scroll
+    </div>
+  </section>
+
+  <!-- O NÁS -->
+  <section id="o-nas">
+    <div class="container">
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <span class="section-label">O nás</span>
+          <h2 class="section-title">Spokojený zákazník<br/>je náš cíl</h2>
+          <div class="section-divider"></div>
+          <p>Jmenuji se <strong>Karel Strýc</strong> a řemeslu se věnuji s láskou a precizností. Každá zakázka je pro mě jedinečná – věnuji ji plnou pozornost od prvního zaměření prostoru až po finální montáž.</p>
+          <p>Věřím, že <strong>kvalitní práce mluví sama za sebe</strong>. Pracuji pečlivě, dodávám v dohodnutých termínech a vždy se snažím překonat očekávání.</p>
+          <p>Primárně působím ve <strong>Zlínském kraji</strong>, po domluvě jsem k dispozici i v okolních krajích.</p>
+        </div>
+        <div class="about-values">
+          <div class="value-card">
+            <h4>Preciznost</h4>
+            <p>Každý detail je důležitý. Přesné zaměření a pečlivá montáž jsou základem.</p>
+          </div>
+          <div class="value-card">
+            <h4>Spolehlivost</h4>
+            <p>Dodržuji termíny a domluvené ceny. Bez nepříjemných překvapení.</p>
+          </div>
+          <div class="value-card">
+            <h4>Zkušenosti</h4>
+            <p>Roky praxe v montáži kuchyní a nábytku zaručují profesionální výsledek.</p>
+          </div>
+          <div class="value-card">
+            <h4>Komunikace</h4>
+            <p>Jsem dostupný, odpovídám rychle a rád poradím ještě před zahájením prací.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGO STRIP – interaktivní divider s výzvou ke kontaktu -->
+  <div class="logo-strip logo-strip--cta" onclick="showMain(); setTimeout(()=>document.querySelector('#kontakt').scrollIntoView({behavior:'smooth'}),100);" style="cursor:pointer;" title="Přejít na kontakt">
+    <div>
+      <div class="logo-strip-text">Karel <span>Strýc</span></div>
+      <div class="logo-strip-sub">Montáže kuchyní &amp; nábytku</div>
+    </div>
+    <div class="logo-strip-divider-text">
+      Zaujala vás moje práce? <span>Kontaktujte mě →</span>
+    </div>
+  </div>
+
+  <!-- SLUŽBY -->
+  <section id="sluzby">
+    <div class="container">
+      <span class="section-label reveal">Co nabízím</span>
+      <h2 class="section-title reveal">Moje služby</h2>
+      <div class="section-divider reveal"></div>
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Montáž kuchyní na míru</h3>
+          <p>Kompletní montáž kuchyňských linek včetně zavěšení horních skříněk, instalace pracovní desky a zapojení spotřebičů dle vašich představ.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><polyline points="8 21 12 17 16 21"/></svg>
+          </div>
+          <h3>Montáž nábytku</h3>
+          <p>Sestavení a instalace nábytku všeho druhu – od obývacích stěn a šatních skříní až po dětské pokoje a kancelářský nábytek.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          </div>
+          <h3>Montáž dveří</h3>
+          <p>Profesionální osazení interiérových dveří včetně zárubní a kování. Přesné a tiché zavírání každých dveří.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          </div>
+          <h3>Zaměření prostoru</h3>
+          <p>Přesné zaměření místnosti jako základ pro správnou objednávku a bezproblémovou montáž. Přijedu k vám a vše změříme společně.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <h3>Odborná konzultace</h3>
+          <p>Poradím vám s výběrem, rozvržením prostoru i s materiály. Konzultace je zdarma a bez závazků.</p>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Rychlé termíny</h3>
+          <p>Snažím se přizpůsobit vašemu harmonogramu. Kontaktujte mě a domluvíme termín, který vám vyhovuje.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UKÁZKY PRACÍ -->
+  <section id="prace">
+    <div class="container">
+      <div class="works-intro reveal">
+        <span class="section-label">Realizace</span>
+        <h2 class="section-title">Ukázky mých prací</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="works-grid">
+
+        <!-- PRÁCE 1 -->
+        <div class="work-card reveal">
+          <div class="work-img">
+            <img src="Dlouhý Zlín (3)-4.webp" alt="Moderní kuchyňská linka Zlín" style="width:100%;height:100%;object-fit:cover;" />
+            <div class="work-img-placeholder">
+              <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </div>
+          </div>
+          <div class="work-body">
+            <h4>Moderní kuchyňská linka</h4>
+            <p>Kompletní montáž kuchyně na míru se zabudovanými spotřebiči a kamennou pracovní deskou ve Zlíně.</p>
+          </div>
+        </div>
+
+        <!-- PRÁCE 2 -->
+        <div class="work-card reveal">
+          <div class="work-img">
+            <img src="Čelůstková_Veselá (30).webp" alt="Vestavěná šatní skříň Otrokovice" style="width:100%;height:100%;object-fit:cover;" /> 
+            <div class="work-img-placeholder">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><polyline points="8 21 12 17 16 21"/></svg>
+            </div>
+          </div>
+          <div class="work-body">
+            <h4>Vestavěná šatní skříň</h4>
+            <p>Šatní skříň na míru využívající každý centimetr prostoru – posuvné dveře s matným sklem, Otrokovice.</p>
+          </div>
+        </div>
+
+        <!-- PRÁCE 3 -->
+        <div class="work-card reveal">
+          <div class="work-img">
+            <img src="Čalová_Veselá (29).webp" alt="Interiérové dveře Uherské Hradiště" style="width:100%;height:100%;object-fit:cover;" /> 
+            <div class="work-img-placeholder">
+              <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 010 8h-1"/><path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z"/></svg>
+            </div>
+          </div>
+          <div class="work-body">
+            <h4>Osazení interiérových dveří</h4>
+            <p>Výměna a instalace nových dveří včetně obložkových zárubní v celém bytě, Uherské Hradiště.</p>
+          </div>
+        </div>
+
+      </div>
+      <div class="works-more reveal">
+        <a href="#" class="btn-outline" onclick="showGallery(); return false;">Zobrazit všechny práce →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EU SPOLUPRÁCE -->
+  <section id="eu">
+    <div class="container">
+      <div class="eu-inner reveal">
+        <div class="eu-text">
+          <span class="section-label">Spolupráce</span>
+          <h2 class="section-title">Podpora z fondů EU</h2>
+          <div class="section-divider"></div>
+          <p>S hrdostí využívám podpory Evropské unie – díky financím z evropských fondů jsem pořídil nové pracovní vozidlo, které mi umožňuje rychle a spolehlivě dorazit ke každému zákazníkovi v kraji i za jeho hranicemi.</p>
+          <span class="eu-highlight">🇪🇺 Spolufinancováno Evropskou unií</span>
+        </div>
+        <div class="eu-vehicle-photo">
+          <img src="IMG_0546.jpg" alt="Pracovní vozidlo Karel Strýc" style="width:100%;height:100%;object-fit:cover;border-radius:4px;" />
+          <div class="eu-vehicle-placeholder">
+            <svg viewBox="0 0 64 36" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#C9B99A" stroke-width="1.5" opacity=".5">
+              <rect x="2" y="12" width="48" height="18" rx="3"/>
+              <path d="M8 12 L14 4 H36 L42 12Z"/>
+              <circle cx="14" cy="30" r="5" stroke="#C9B99A"/>
+              <circle cx="36" cy="30" r="5" stroke="#C9B99A"/>
+              <rect x="50" y="18" width="12" height="8" rx="2"/>
+              <line x1="50" y1="22" x2="62" y2="22"/>
+            </svg>
+            <p style="color:var(--sand);font-size:.8rem;margin-top:.8rem;opacity:.6;">Fotka vozidla</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTAKT -->
+  <section id="kontakt">
+    <div class="container">
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <span class="section-label">Kontakt</span>
+          <h2 class="section-title">Zaujala vás moje práce?</h2>
+          <div class="section-divider"></div>
+          <p>Pokud se vám líbí moje práce nebo máte zájem o montáž kuchyně, nábytku či dveří, neváhejte mě kontaktovat. Rád si s vámi domluvím schůzku a nezávazně prodiskutuji vaše požadavky.</p>
+          <div class="contact-details">
+            <div class="contact-row">
+              <div class="contact-row-icon">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="contact-row-label">Telefon</div>
+                <div class="contact-row-val"><a href="tel:+420777000000">+420 777 000 000</a></div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <div class="contact-row-label">E-mail</div>
+                <div class="contact-row-val"><a href="mailto:info@montazekuchynistryc.cz">info@montazekuchynistryc.cz</a></div>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon">
+                <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="contact-row-label">Sídlo</div>
+                <div class="contact-row-val">Zlínský kraj</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="region-box reveal">
+          <h3>Oblast působení</h3>
+          <ul class="region-list">
+            <li class="primary"><span class="dot"></span> Zlínský kraj <em style="font-size:.8rem;color:var(--muted);margin-left:.4rem;">– hlavní oblast</em></li>
+            <li><span class="dot"></span> Olomoucký kraj <em style="font-size:.8rem;color:var(--muted);margin-left:.4rem;">– po domluvě</em></li>
+            <li><span class="dot"></span> Jihomoravský kraj <em style="font-size:.8rem;color:var(--muted);margin-left:.4rem;">– po domluvě</em></li>
+            <li><span class="dot"></span> Moravskoslezský kraj <em style="font-size:.8rem;color:var(--muted);margin-left:.4rem;">– po domluvě</em></li>
+          </ul>
+          <p class="region-note">Montáž mimo hlavní oblast závisí na rozsahu zakázky a domluvě. Neváhejte se zeptat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div><!-- /#main-site -->
+
+
+<!-- ══ GALERIE PAGE ══ -->
+<div id="galerie-page">
+  <section style="padding-top:6rem;">
+    <div class="container">
+      <button class="btn-back" onclick="showMain()">
+        <svg viewBox="0 0 24 24" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        Zpět na hlavní stránku
+      </button>
+      <span class="section-label">Galerie</span>
+      <h2 class="section-title">Všechny realizace</h2>
+      <div class="section-divider"></div>
+      <div class="galerie-grid">
+
+        <!-- GALERIE POLOŽKA 1 -->
+        <div class="galerie-item">
+          <img src="Dlouhý Zlín (3)-4.webp" alt="Rohová kuchyně Zlín" style="width:100%;height:200px;object-fit:cover;" />
+          <div class="galerie-item-body"><p>Rohová kuchyně s bílým lakem a pracovní deskou z přírodního kamene, Zlín.</p></div>
+        </div>
+
+        <!-- GALERIE POLOŽKA 2 -->
+        <div class="galerie-item">
+          <img src="Burdík_Slavkov pod Hostýnem (32).webp" alt="Obývací stěna Vsetín" style="width:100%;height:200px;object-fit:cover;" />
+          <div class="galerie-item-body"><p>Obývací stěna s integrovaným elektrickým krbem a podsvícenými policemi, Vsetín.</p></div>
+        </div>
+
+        <!-- GALERIE POLOŽKA 3 -->
+        <div class="galerie-item">
+          <img src="Barová_ZL 005-4.webp" alt="Obývací stěna Vsetín" style="width:100%;height:200px;object-fit:cover;" />
+          <div class="galerie-item-body"><p>Kompletní výměna dveří v bytě včetně obložkových zárubní, Kroměříž.</p></div>
+        </div>
+
+        <!-- GALERIE POLOŽKA 4 -->
+        <div class="galerie-item">
+          <img src="Brulíková_Nivnice 027-7.webp" alt="Obývací stěna Vsetín" style="width:100%;height:200px;object-fit:cover;" />
+          <div class="galerie-item-body"><p>Kuchyňská linka ve tvaru L se zabudovanou myčkou a troubou, Uherské Hradiště.</p></div>
+        </div>
+
+        <!-- GALERIE POLOŽKA 5 -->
+        <div class="galerie-item">
+          <img src="Koplíková_Lukoveček (4).webp" alt="Obývací stěna Vsetín" style="width:100%;height:200px;object-fit:cover;" />
+          <div class="galerie-item-body"><p>Šatní skříň do chodby s vnitřním osvětlením a zrcadlovými dveřmi, Uherský Brod.</p></div>
+        </div>
+
+        <!-- GALERIE POLOŽKA 6 -->
+        <div class="galerie-item">
+          <img src="Žůrek_ZL 028.webp" alt="Obývací stěna Vsetín" style="width:100%;height:200px;object-fit:cover;" />
+          <div class="galerie-item-body"><p>Dětský pokoj na míru s patrovou postelí a integrovaným pracovním koutem, Zlín.</p></div>
+        </div>
+
+      </div>
+      <div style="margin-top:3rem;text-align:center;">
+        <p style="font-size:1rem;color:var(--muted);margin-bottom:1.5rem;">Líbí se vám moje práce? Ozvěte se mi!</p>
+        <a href="#" class="hero-cta" onclick="showMain(); setTimeout(()=>document.querySelector('#kontakt').scrollIntoView({behavior:'smooth'}),100); return false;">Kontaktovat mě</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand">Karel Strýc – Montáže kuchyní &amp; nábytku</div>
+  <div class="footer-copy">&copy; 2025 Karel Strýc. Všechna práva vyhrazena.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
